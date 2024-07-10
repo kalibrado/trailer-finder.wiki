@@ -11,4 +11,13 @@
 - Configurable via a simple YAML file.
 - Can be run locally or with Docker.
 
+## Sections
+* [Local Usage](https://github.com/kalibrado/trailer-finder/wiki/Local-Usage)
 
+* [Dokcer Usage](https://github.com/kalibrado/trailer-finder/wiki/Dokcer-Usage)
+
+* [Contributing](https://github.com/kalibrado/trailer-finder/wiki/Contributing)
+
+## Support
+
+If you encounter any issues or have questions, feel free to open an issue on the [GitHub repository](https://github.com/kalibrado/trailer-finder/issues).
