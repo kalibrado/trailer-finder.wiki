@@ -22,8 +22,8 @@ Trailer Finder is a versatile automation tool designed to streamline the process
 
 For detailed documentation, including setup instructions and configuration options, please refer to the documentation files:
 
-- [English Documentation](./doc/README.en.md)
-- [Documentation Française](./doc/README.fr.md)
+- [English Documentation](https://github.com/kalibrado/trailer-finder/wiki/English-Documentation)
+- [Documentation Française](https://github.com/kalibrado/trailer-finder/wiki/Documentation-Fran%C3%A7aise)
 
 ---
 
