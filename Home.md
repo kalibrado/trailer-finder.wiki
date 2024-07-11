@@ -19,9 +19,8 @@ Trailer Finder is a versatile automation tool designed to streamline the process
 
 For detailed documentation, including setup instructions and configuration options, please refer to the documentation files:
 
-- English Documentation: [./doc/README.en.md](./doc/README.en.md)
-- Documentation Française : [./doc/README.fr.md](./doc/README.fr.md)
-
+- English Documentation: [README.en](README.en)
+- Documentation Française : [README.fr](README.fr) 
 ---
 
 ## Troubleshooting
