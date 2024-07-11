@@ -1,4 +1,4 @@
-### Trailer Finder
+### [Trailer Finder](https://github.com/kalibrado/trailer-finder/wiki)
 
 ### Description
 
