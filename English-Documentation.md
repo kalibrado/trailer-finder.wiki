@@ -1,3 +1,5 @@
+### [Trailer Finder](https://github.com/kalibrado/trailer-finder/wiki)
+
 ### Description
 
 Trailer Finder is a Python-based automation tool designed to search and download movie and TV show trailers using Radarr and Sonarr APIs. It interacts with TMDB (The Movie Database) to fetch trailer information and utilizes yt-dlp to download trailers from YouTube. The tool is configurable via a YAML file and supports various options such as trailer search keywords, maximum trailer duration, and output directory settings.
